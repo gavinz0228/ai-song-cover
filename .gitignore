@@ -1,0 +1,29 @@
+# 上游源码与模型权重（由 scripts/setup.sh 生成）
+vendor/
+checkpoints/
+*.safetensors
+*.safetensors.incomplete
+*.pt
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.python-version
+
+# 生成结果与素材
+output/
+out/
+gradio_outputs/
+*.wav
+*.mp3
+*.flac
+*.m4a
+!assets/*.wav
+
+# 本机配置
+.env
+config/my-*.toml
+
+# 系统
+.DS_Store

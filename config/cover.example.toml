@@ -1,0 +1,39 @@
+# AI Song Cover —— cover 任务模板
+# 用法：cp config/cover.example.toml config/my-cover.toml，改完执行
+#       ./scripts/cover.sh config/my-cover.toml
+
+task_type = "cover"
+
+# 参考音频（伴奏或整首歌）。支持 ~，相对路径按脚本执行目录解析。
+src_audio = "~/Music/your-instrumental.wav"
+
+# 风格描述：曲风 + 人声 + 情绪 + 速度。中英文均可。
+caption = "Mandarin pop ballad, male vocal, emotional and breathy, 72 BPM, warm piano and strings"
+
+# 歌词：文件路径（相对配置文件所在目录）或直接写文本。
+# 想用 5Hz LM 自动写词，可设为 "generate" 并开启 thinking（cover 任务不推荐）。
+lyrics = "../lyrics/example.txt"
+
+vocal_language = "zh"
+
+# 目标时长（秒）。建议与伴奏时长一致；-1 = 由模型决定。
+duration = 240.0
+
+# 对参考音频的保留强度 0.0–1.0：
+#   0.2–0.3 偏风格迁移（结构可能变化）
+#   0.4–0.6 保留原曲结构、换人声唱法（推荐起点 0.4）
+audio_cover_strength = 0.4
+
+# turbo 模型 8 步即可；固定种子便于 A/B 对比，-1 为每次随机。
+inference_steps = 8
+seed = -1
+
+enable_normalization = true
+normalization_db = -1.0
+
+# 输出目录（相对 ACE-Step 项目根，即 vendor/ACE-Step-1.5/output）
+save_dir = "output"
+
+# 可选：指定模型与权重目录。默认自动选择可用的 DiT 模型。
+# config_path = "acestep-v15-turbo"
+# checkpoint_dir = "~/Projects/ace-step-15/checkpoints"
