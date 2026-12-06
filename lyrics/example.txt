@@ -1,24 +1,28 @@
-歌词格式说明
+Lyric format
 ============
 
-- 纯文本，UTF-8 编码，一行一句。
-- 用空行分隔段落（主歌 / 副歌），模型对段落结构更敏感。
-- 不要写时间戳，不需要标注段落名；如需结构标记，可用 [Verse] / [Chorus] 单独成行。
-- 歌词长度建议与伴奏时长匹配：中文慢歌约每分钟 18–24 句。
+- Plain text, UTF-8, one phrase per line.
+- Separate sections (verse / chorus) with a blank line; the model is sensitive
+  to structure.
+- No timestamps. Section tags are optional; if you want them, put [Verse] or
+  [Chorus] on their own line.
+- Match length to the instrumental: a slow Mandarin pop song takes roughly
+  18–24 lines per minute.
 
-下面是一段用于测试流程的示例歌词（本仓库原创，可直接替换）：
+The lyrics below are an original demo for testing the pipeline. Replace them
+with your own.
 
-夜色把街道拉得很长
-我把耳机调到最大声量
-那些没说完的旧对白
-在风里慢慢地散开
+Streetlights stretch the night out thin
+I turn the volume up against the wind
+All the words we never said
+Are drifting somewhere overhead
 
-如果时间可以倒带
-我会不会勇敢一点
-把藏在心里那句话
-唱给那年夏天的你
+If I could rewind the tape
+Would I be braver than I was
+Say the thing I kept inside
+To the summer version of us
 
-灯火一盏一盏地暗
-旋律一遍一遍地转
-我还在原地轻轻唱
-等一个不会来的回响
+Lights go out one by one
+Melodies come undone
+I stay here, humming slow
+Waiting for an echo that won't come

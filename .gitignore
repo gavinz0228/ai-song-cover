@@ -1,4 +1,4 @@
-# 上游源码与模型权重（由 scripts/setup.sh 生成）
+# Upstream source and model weights (produced by scripts/setup.sh)
 vendor/
 checkpoints/
 *.safetensors
@@ -11,7 +11,7 @@ __pycache__/
 *.py[cod]
 .python-version
 
-# 生成结果与素材
+# Outputs and media assets
 output/
 out/
 gradio_outputs/
@@ -19,11 +19,10 @@ gradio_outputs/
 *.mp3
 *.flac
 *.m4a
-!assets/*.wav
 
-# 本机配置
+# Local config
 .env
 config/my-*.toml
 
-# 系统
+# OS
 .DS_Store
